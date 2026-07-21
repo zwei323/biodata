@@ -18,8 +18,8 @@ $tentang = "Halo! Saya adalah seorang pelajar yang memiliki minat dalam bidang t
 
 $pendidikan = [
     ["jenjang" => "SMK PGRI 2 PONOROGO", "tahun" => "2024 — Sekarang", "ket" => "Fokus pada pemrograman web & basis data"],
-    ["jenjang" => "Pondok Badi usy syamsi",                     "tahun" => "2020 — 2023",     "ket" => "Ngaji"],
-    ["jenjang" => "MI AL-HIKMAH",                       "tahun" => "2014 — 2020",     "ket" => "Dolan"],
+    ["jenjang" => "Pondok Badi usy syamsi",                     "tahun" => "2020 — 2023",     "ket" => "Pelajar"],
+    ["jenjang" => "MI AL-HIKMAH",                       "tahun" => "2014 — 2020",     "ket" => "Pelajar"],
 ];
 
 $keahlian = [
